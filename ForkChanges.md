@@ -1,7 +1,9 @@
 ## Differences between drtshock/EssentialsX and HunterGPlays/EssentialsX
 * Formats money by comma-separating it.
   * e.g. `$12345678.90` would appear as `$12,345,678.90`.
+  * ![Several demonstrations of comma-separated money](http://i.imgur.com/IuSZvDS.png)
 * Activates flying for players upon login.
   * Requires the `essentials.fly.onlogin` permission node.
   * Activated by default with OPs.
+  * ![Demonstration of auto-fly upon login](http://i.imgur.com/DE6b5iw.png)
 * Fancy messages.
