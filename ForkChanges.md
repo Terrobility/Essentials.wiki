@@ -2,7 +2,6 @@
 * Fancy messages.
 * Formats money by comma-separating it.
   * e.g. `$12345678.90` would appear as `$12,345,678.90`.
-  * ![Several demonstrations of comma-separated money](http://i.imgur.com/IuSZvDS.png)
   * It even features a config option!
   * ![comma-separated-money](http://i.imgur.com/zqKeYPn.png)
 * Activates flying for players upon login.
@@ -12,3 +11,6 @@
 * /rawbroadcast command
   * Allows you to broadcast messages without the prefix from /broadcast.
   * ![Rawbroadcast demonstration](http://i.imgur.com/D5A4z1C.png)
+* Fancier /baltop
+  * Allows for formatting it in messages.properties
+  * ![Baltop demonstration](http://i.imgur.com/Vg1ehNS.png)
