@@ -14,3 +14,6 @@
 * Fancier /baltop
   * Allows for formatting it in messages.properties
   * ![Baltop demonstration](http://i.imgur.com/Vg1ehNS.png)
+* Compilex mode
+  * I'm definitely not making a pull request for this one
+  * ![Doubled tps](http://i.imgur.com/v1fhre6.gif)
